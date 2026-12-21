@@ -1,13 +1,13 @@
 <!doctype html>
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08111d"><title>ZEDALIT PYTHON</title>
 <style>
-:root{color-scheme:dark;--bg:#08111d;--card:#122337;--line:#263b51;--blue:#16a8f5;--muted:#91a8bd;--text:#edf5ff;--green:#35c98b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,Arial,sans-serif}.wrap{max-width:820px;margin:auto;padding:0 18px 40px}.top{height:68px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;letter-spacing:2px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:3px}.streak{color:#f6bd60;font-size:13px}.progress{padding:18px 0}.progress label{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;letter-spacing:1px;margin-bottom:8px}.bar{height:7px;background:#1a2b3d;border-radius:20px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .2s}.head{padding:22px 0}.tag{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:1px}.head h1{font-size:clamp(28px,7vw,40px);margin:8px 0}.head p{color:var(--muted);margin:0}.mascot{display:flex;gap:12px;align-items:center;margin-top:18px}.snake{font-size:38px;background:#142b40;border-radius:16px;padding:8px}.bubble{background:#122438;border:1px solid #28435a;border-radius:12px;padding:11px;font-size:12px;color:#b9cddd}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:17px;margin:13px 0}.title{font-weight:800;font-size:16px;margin-bottom:12px}.text{color:#c0d0df;line-height:1.65;font-size:14px}.example{background:#091725;border:1px solid #294258;padding:12px;border-radius:9px;color:#8ce0b7;font:13px monospace;white-space:pre-wrap;margin:10px 0}.task{color:#b9cddd;font-size:13px;line-height:1.5}.editor{background:#081522;border:1px solid #294258;border-radius:12px;overflow:hidden;margin-top:12px}.tabs{display:flex;align-items:center;padding:8px;border-bottom:1px solid #1e3448;gap:6px}.tabs button,.btn{border:0;border-radius:8px;padding:9px 13px;font-weight:800;cursor:pointer}.tabs button{background:#14263a;color:#a9bfd1;font-size:10px}.tabs .active{background:#1b344a;color:white}.tabs .run{margin-left:auto;background:var(--blue);color:#061421}textarea{width:100%;min-height:145px;resize:vertical;background:#081522;color:#8ce0b7;border:0;outline:0;padding:15px;font:13px/1.65 monospace}pre{margin:0;min-height:145px;padding:15px;white-space:pre-wrap;overflow-wrap:anywhere;color:#8ce0b7;font:13px/1.65 monospace}.btn{background:var(--blue);color:#041522;width:100%;margin-top:12px}.notice{padding:10px;border-radius:8px;font-size:13px;margin-top:10px}.good{background:#103a2d;color:#75e8b3}.bad{background:#40202a;color:#ff9aaa}.row{display:flex;gap:9px;margin:14px 0}.row button{flex:1;background:#173c58;color:#bce7ff;border:1px solid #286187;border-radius:9px;padding:12px;font-weight:700}.row button:disabled{opacity:.35}.all{width:100%;text-align:left;background:transparent;border:0;border-top:1px solid var(--line);padding:16px 3px;color:var(--text);font-weight:800;font-size:14px}.list{display:grid;gap:6px}.lesson{display:flex;align-items:center;gap:10px;text-align:left;background:#0d1b2a;color:var(--text);border:1px solid var(--line);padding:10px;border-radius:9px}.lesson.sel{border-color:var(--blue)}.num{width:28px;height:28px;display:grid;place-items:center;background:#1b3348;border-radius:8px;color:#9fdcff;font-size:12px}.lesson small{display:block;color:var(--muted);margin-top:3px}.done{margin-left:auto;color:var(--green);font-size:10px}.hint{font-size:11px;color:var(--muted);margin-top:8px}.footer{text-align:center;color:#7890a5;font-size:11px;padding:22px}@media(min-width:650px){.wrap{padding-left:28px;padding-right:28px}.card{padding:21px}}
+:root{color-scheme:dark;--bg:#08111d;--card:#122337;--line:#263b51;--blue:#16a8f5;--muted:#91a8bd;--text:#edf5ff;--green:#35c98b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,Arial,sans-serif}.wrap{max-width:820px;margin:auto;padding:0 18px 40px}.top{height:68px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;letter-spacing:2px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:3px}.streak{color:#f6bd60;font-size:13px}.progress{padding:18px 0}.progress label{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;letter-spacing:1px;margin-bottom:8px}.bar{height:7px;background:#1a2b3d;border-radius:20px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .2s}.head{padding:22px 0}.tag{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:1px}.head h1{font-size:clamp(28px,7vw,40px);margin:8px 0}.head p{color:var(--muted);margin:0}.mascot{display:flex;gap:12px;align-items:center;margin-top:18px}.snake{font-size:38px;background:#142b40;border-radius:16px;padding:8px}.bubble{background:#122438;border:1px solid #28435a;border-radius:12px;padding:11px;font-size:12px;color:#b9cddd}.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:17px;margin:13px 0}.title{font-weight:800;font-size:16px;margin-bottom:12px}.text{color:#c0d0df;line-height:1.65;font-size:14px}.example{background:#091725;border:1px solid #294258;padding:12px;border-radius:9px;color:#8ce0b7;font:13px monospace;white-space:pre-wrap;margin:10px 0}.task{color:#b9cddd;font-size:13px;line-height:1.5}.editor{background:#081522;border:1px solid #294258;border-radius:12px;overflow:hidden;margin-top:12px}.tabs{display:flex;align-items:center;padding:8px;border-bottom:1px solid #1e3448;gap:6px}.tabs button,.btn{border:0;border-radius:8px;padding:9px 13px;font-weight:800;cursor:pointer}.tabs button{background:#14263a;color:#a9bfd1;font-size:10px}.tabs .active{background:#1b344a;color:white}.tabs .run{margin-left:auto;background:var(--blue);color:#061421}textarea{width:100%;min-height:145px;resize:vertical;background:#081522;color:#8ce0b7;border:0;outline:0;padding:15px;font:13px/1.65 monospace}pre{margin:0;min-height:145px;padding:15px;white-space:pre-wrap;overflow-wrap:anywhere;color:#8ce0b7;font:13px/1.65 monospace}.btn{background:var(--blue);color:#041522;width:100%;margin-top:12px}.notice{padding:10px;border-radius:8px;font-size:13px;margin-top:10px}.good{background:#103a2d;color:#75e8b3}.bad{background:#40202a;color:#ff9aaa}.row{display:flex;gap:9px;margin:14px 0}.row button{flex:1;background:#173c58;color:#bce7ff;border:1px solid #286187;border-radius:9px;padding:12px;font-weight:700}.row button:disabled{opacity:.35}.all{width:100%;text-align:left;background:transparent;border:0;border-top:1px solid var(--line);padding:16px 3px;color:var(--text);font-weight:800;font-size:14px}.list{display:grid;gap:6px}.lesson{display:flex;align-items:center;gap:10px;text-align:left;background:#0d1b2a;color:var(--text);border:1px solid var(--line);padding:10px;border-radius:9px}.lesson.sel{border-color:var(--blue)}.num{width:28px;height:28px;display:grid;place-items:center;background:#1b3348;border-radius:8px;color:#9fdcff;font-size:12px}.lesson small{display:block;color:var(--muted);margin-top:3px}.done{margin-left:auto;color:var(--green);font-size:10px}.hint{font-size:11px;color:var(--muted);margin-top:8px}.footer{text-align:center;color:#7890a5;font-size:11px;padding:22px}.hintbox{margin-top:14px;padding:13px;border:1px solid #294258;border-radius:12px;background:#0d1b2a}.hinthead{font-weight:800;font-size:13px;margin-bottom:8px}.hintactions{display:flex;gap:8px;flex-wrap:wrap}.hintactions button{border:1px solid #31516b;border-radius:8px;background:#18344c;color:#cceaff;padding:10px 12px;font-weight:700}.hintactions button:disabled{opacity:.4}.hintline{margin:8px 0;padding:10px;border-left:3px solid var(--blue);background:#12283b;border-radius:6px;color:#d4e7f7;font-size:13px;line-height:1.5}.solution{margin-top:10px;padding:12px;border:1px dashed #d1a85b;border-radius:8px;background:#251f16}.solution b{color:#f6bd60;font-size:12px}.solution pre{min-height:0;padding:8px 0 0;background:transparent;color:#9be6bd}.learnnote{font-size:11px;color:var(--muted);margin-top:9px}@media(min-width:650px){.wrap{padding-left:28px;padding-right:28px}.card{padding:21px}}
 </style></head><body><main class="wrap">
 <header class="top"><div class="brand">ZEDALIT<small>PYTHON</small></div><div class="streak">🐍 <b id="count">0</b> / 30 уроков</div></header>
 <section class="progress"><label><span>ТВОЙ ПРОГРЕСС</span><b id="percent">0%</b></label><div class="bar"><i id="bar"></i></div></section>
 <section class="head"><div class="tag" id="daytag">ДЕНЬ 1 ИЗ 30</div><h1 id="heading">Первый код</h1><p id="subtitle">Твоя первая программа на Python</p><div class="mascot"><div class="snake">🐍</div><div class="bubble"><b>Привет, программист!</b><br>Проходи уроки, пиши код и проверяй себя. Прогресс сохраняется на этом устройстве.</div></div></section>
 <section class="card"><div class="title">📘 Теория</div><div class="text" id="theory"></div><div class="example" id="sample"></div><div class="text" id="explain"></div></section>
-<section class="card"><div class="title">⌨️ Практика</div><div class="task" id="task"></div><div class="editor"><div class="tabs"><button id="scriptTab" class="active">SCRIPT</button><button id="consoleTab">CONSOLE</button><button id="run" class="run">▶ RUN</button></div><div id="scriptPane"><textarea id="code" spellcheck="false" aria-label="Редактор Python"></textarea></div><div id="consolePane" hidden><pre id="output">Нажми RUN, чтобы запустить Python.</pre></div></div><button class="btn" id="check">✓ ПРОВЕРИТЬ ЗАДАНИЕ</button><div id="notice"></div><div class="hint">Python запускается прямо в браузере с помощью Pyodide. Первый запуск может занять несколько секунд.</div></section>
+<section class="card"><div class="title">⌨️ Практика</div><div class="task" id="task"></div><div class="editor"><div class="tabs"><button id="scriptTab" class="active">SCRIPT</button><button id="consoleTab">CONSOLE</button><button id="run" class="run">▶ RUN</button></div><div id="scriptPane"><textarea id="code" spellcheck="false" aria-label="Редактор Python"></textarea></div><div id="consolePane" hidden><pre id="output">Нажми RUN, чтобы запустить Python.</pre></div></div><button class="btn" id="check">✓ ПРОВЕРИТЬ ЗАДАНИЕ</button><div id="notice" role="status" aria-live="polite"></div><div class="hintbox"><div class="hinthead">💡 Нужна помощь? Открывай подсказки по одной</div><div class="hintactions"><button id="hintBtn" type="button">Показать подсказку 1</button><button id="solutionBtn" type="button" disabled>Показать решение</button></div><div id="hintContent" aria-live="polite"></div><div class="solution" id="hintSolution" hidden><b>Решение по твоему запросу</b><pre id="solutionCode"></pre></div><div class="learnnote">Сначала попробуй сам. Каждая следующая подсказка раскрывает чуть больше, а решение открывается только после трёх подсказок и твоего нажатия.</div></div><div class="hint">Python запускается прямо в браузере с помощью Pyodide. Первый запуск может занять несколько секунд. Для input() появится окно ввода.</div></section>
 <div class="row"><button id="prev">← Назад</button><button id="next">Следующий урок →</button></div>
 <button class="all" id="toggle">☷ Все 30 уроков　⌄</button><section class="list" id="list" hidden></section>
 <div class="footer">Учись каждый день — и создавай свои проекты. • ZEDALIT</div></main>
@@ -45,15 +45,233 @@ const lessons=[
 ["Подготовка игры","Игровой цикл повторяет обновление состояния и отрисовку. Сначала спланируй правила.","running = True\nwhile running:\n    # обновить игру\n    running = False","Для игры нужны состояние, управление, столкновения и отрисовка.","game loop","Создай цикл while для игрового цикла.","running = True\nwhile running:\n    running = False"],
 ["Финальный проект: Змейка","Собери игру из циклов, условий, списков и функций. Ниже — стартовая логика движения змейки.","snake = [(5, 5), (4, 5), (3, 5)]\ndirection = (1, 0)\nhead = (snake[0][0] + direction[0], snake[0][1] + direction[1])\nsnake.insert(0, head)\nsnake.pop()\nprint(snake)","Это логическая основа. Для полноценной графической игры добавь поле, еду, управление и проверку столкновений.","snake","Создай список snake и добавь новую голову в начало.","snake = [(1, 1), (0, 1)]\nsnake.insert(0, (2, 1))\nprint(snake)"]
 ];
-let day=1,done=[],pyodide=null,loading=null;
+
+const starters = [
+  "# Напиши команду print() ниже",
+  "# Создай переменную name\n# Затем выведи её через print()",
+  "# Создай переменную age\n# Выведи её тип с помощью type()",
+  "# Выведи результат сложения 7 и 5",
+  "# Получи имя через input()\n# Выведи переменную name",
+  "# Преврати текст \"12\" в число через int()",
+  "age = 20\n# Добавь условие if age >= 18",
+  "# Сравни числа 10 и 4 с помощью >",
+  "# Используй логический оператор and",
+  "# Создай переменные a и b\n# Выведи их сумму",
+  "# Создай список numbers из нескольких чисел",
+  "items = [4, 5, 6]\n# Выведи первый элемент списка",
+  "# Напиши цикл for с range(3)",
+  "n = 0\n# Напиши цикл while, пока n < 2",
+  "# Создай функцию hello и вызови её",
+  "# Создай функцию add(a, b)\n# Верни сумму через return",
+  "# Создай словарь player с парой ключ: значение",
+  "# Вызови lower() у строки \"HELLO\"",
+  "# Импортируй math\n# Вычисли квадратный корень числа",
+  "# Импортируй random\n# Получи случайное число от 1 до 10",
+  "# Добавь блок try и обработчик except",
+  "# Открой файл в режиме записи и сохрани текст",
+  "# Создай кортеж point из двух чисел",
+  "# Создай множество, в котором повторяющиеся значения станут уникальными",
+  "# Создай класс Dog",
+  "# Создай класс A с методом __init__ и атрибутом self.value",
+  "# Импортируй json\n# Преврати словарь в JSON-строку",
+  "# Импортируй turtle и создай черепаху",
+  "# Создай игровой цикл while",
+  "snake = [(1, 1), (0, 1)]\n# Добавь новую голову в начало списка через insert()"
+];
+const conceptExamples = [
+  "print(\"Привет!\")",
+  "city = \"Москва\"\nprint(city)",
+  "temperature = 22.5\nprint(type(temperature))",
+  "print(2 + 3)\nprint(10 * 2)",
+  "pet = input(\"Как зовут питомца? \")\nprint(pet)",
+  "price = int(\"250\")\nprint(price)",
+  "score = 75\nif score >= 60:\n    print(\"Зачёт\")",
+  "print(5 == 5)\nprint(8 > 3)",
+  "print(True or False)",
+  "a = 6\nb = 3\nprint(a - b)\nprint(a * b)",
+  "colors = [\"синий\", \"зелёный\"]\nprint(colors)",
+  "animals = [\"кот\", \"пёс\", \"лиса\"]\nprint(animals[1])",
+  "for number in range(2):\n    print(number)",
+  "counter = 0\nwhile counter < 3:\n    print(counter)\n    counter += 1",
+  "def goodbye():\n    print(\"Пока!\")\ngoodbye()",
+  "def multiply(a, b):\n    return a * b\nprint(multiply(3, 4))",
+  "user = {\"name\": \"Alex\", \"age\": 12}\nprint(user[\"age\"])",
+  "print(\"python\".upper())",
+  "import math\nprint(math.ceil(4.2))",
+  "import random\nprint(random.choice([\"кот\", \"пёс\", \"лиса\"]))",
+  "try:\n    number = int(\"10\")\nexcept ValueError:\n    print(\"Нужно число\")",
+  "with open(\"note.txt\", \"w\") as file:\n    file.write(\"Привет!\")",
+  "coordinates = (10, 20)\nprint(coordinates[0])",
+  "tags = set([\"python\", \"code\", \"python\"])\nprint(tags)",
+  "colors = {\"красный\", \"синий\", \"красный\"}\nprint(colors)",
+  "class Cat:\n    def meow(self):\n        print(\"Мяу!\")\nCat().meow()",
+  "class Car:\n    def __init__(self):\n        self.model = \"машина\"\ncar = Car()\nprint(car.model)",
+  "import json\ndata = json.loads('{\"score\": 10}')\nprint(data[\"score\"])",
+  "import turtle\nt = turtle.Turtle()\nt.left(90)\nt.backward(50)",
+  "lives = 3\nwhile lives > 0:\n    lives -= 1\nprint(\"Игра окончена\")",
+  "snake = [(2, 2), (1, 2)]\nprint(\"Длина змейки:\", len(snake))"
+];
+const lessonHints = [
+  [
+    "Команда для вывода на экран называется print.",
+    "Текст нужно поместить внутрь круглых скобок и кавычек.",
+    "Начни с print, затем открой скобку, напиши Hello, World! в кавычках и закрой скобку."
+  ],
+  [
+    "Переменная создаётся через знак =.",
+    "Слева напиши name, справа присвой текст в кавычках.",
+    "После присваивания передай name в print()."
+  ],
+  [
+    "Число можно сохранить в переменную age.",
+    "Функция type() принимает значение или имя переменной.",
+    "Сначала age = 12, затем выведи type(age)."
+  ],
+  [
+    "Для сложения используется оператор +.",
+    "Оба числа должны стоять по разные стороны плюса.",
+    "Помести выражение 7 + 5 внутрь print()."
+  ],
+  [
+    "input() ждёт, пока пользователь введёт текст.",
+    "Сохрани результат input() в переменную name.",
+    "После ввода выведи сохранённую переменную через print(name)."
+  ],
+  [
+    "int() превращает строку с целым числом в число.",
+    "Передай строку \"12\" внутрь круглых скобок int().",
+    "Сохрани результат int(\"12\") в переменную и выведи её."
+  ],
+  [
+    "Условие начинается с if.",
+    "После if напиши age >= 18 и поставь двоеточие.",
+    "Следующую строку напиши с отступом и добавь print()."
+  ],
+  [
+    "Знак > означает «больше».",
+    "Сравнение можно поместить прямо в print().",
+    "Проверь выражение 10 > 4."
+  ],
+  [
+    "Оператор and соединяет два логических значения.",
+    "Обе стороны and должны быть True или False.",
+    "Попробуй выражение True and False внутри print()."
+  ],
+  [
+    "Сначала создай две переменные: a и b.",
+    "Присвой каждой переменной число через =.",
+    "Вызови print(a + b), чтобы показать сумму."
+  ],
+  [
+    "Список записывается внутри квадратных скобок.",
+    "Элементы разделяются запятыми.",
+    "Присвой numbers список, например из трёх чисел."
+  ],
+  [
+    "У списков индексация начинается с нуля.",
+    "Первый элемент находится по индексу 0.",
+    "Используй items[0] внутри print()."
+  ],
+  [
+    "Цикл начинается со слова for.",
+    "Используй переменную-счётчик и range(3).",
+    "Шаблон: for i in range(3):, а внутри с отступом — print(i)."
+  ],
+  [
+    "Цикл while повторяется, пока условие истинно.",
+    "Условие должно быть n < 2.",
+    "Не забудь менять n внутри цикла, например увеличивать на 1."
+  ],
+  [
+    "Функция объявляется словом def.",
+    "После def напиши hello и круглые скобки.",
+    "Добавь двоеточие, тело функции с отступом и затем вызови hello()."
+  ],
+  [
+    "Функция может принимать два параметра: a и b.",
+    "Внутри функции используй return, чтобы вернуть результат.",
+    "После def add(a, b): на новой строке с отступом верни a + b."
+  ],
+  [
+    "Словарь записывается в фигурных скобках.",
+    "Внутри каждая пара выглядит как \"ключ\": значение.",
+    "Создай player = {\"name\": \"Alex\"} и затем выведи player."
+  ],
+  [
+    "lower() переводит буквы строки в нижний регистр.",
+    "Метод вызывается после точки у строки.",
+    "Попробуй print(\"HELLO\".lower())."
+  ],
+  [
+    "Сначала подключи модуль командой import.",
+    "Нужный модуль — math, функция — sqrt().",
+    "Вызови math.sqrt(9) и выведи результат."
+  ],
+  [
+    "Случайные функции находятся в модуле random.",
+    "Нужная функция называется randint.",
+    "Вызови random.randint(1, 10) после импорта random."
+  ],
+  [
+    "Блок try содержит код, который может вызвать ошибку.",
+    "После него напиши except и тип ошибки.",
+    "У try и except поставь двоеточия, а команды внутри сделай с отступом."
+  ],
+  [
+    "open() получает имя файла и режим работы.",
+    "Режим \"w\" означает запись.",
+    "Можно использовать with open(\"test.txt\", \"w\") as f: и внутри f.write(\"Hi\")."
+  ],
+  [
+    "Кортеж записывается в круглых скобках.",
+    "Положи внутрь два числа, разделив их запятой.",
+    "Создай point = (2, 4) и выведи point."
+  ],
+  [
+    "Множество можно создать через set().",
+    "Передай в set() список с повторяющимися числами.",
+    "Например, set([1, 1, 2]) оставит только уникальные значения."
+  ],
+  [
+    "Класс создаётся с помощью class.",
+    "После class напиши имя Dog и двоеточие.",
+    "Внутрь класса можно добавить pass, затем создать объект Dog()."
+  ],
+  [
+    "Конструктор объекта называется __init__.",
+    "Первый параметр метода — self.",
+    "Внутри __init__ присвой self.value = 1, затем создай объект класса."
+  ],
+  [
+    "Модуль для JSON называется json.",
+    "Функция dumps превращает Python-данные в JSON-строку.",
+    "Импортируй json и вызови json.dumps() для словаря."
+  ],
+  [
+    "Сначала нужен import turtle.",
+    "Создай объект: t = turtle.Turtle().",
+    "Уже у объекта t можно вызвать метод forward(100)."
+  ],
+  [
+    "Игровой цикл часто проверяет переменную running.",
+    "Пока running равно True, цикл продолжает работу.",
+    "Создай while running: и внутри измени running, чтобы цикл завершился."
+  ],
+  [
+    "Положение частей змейки хранится в списке.",
+    "insert(0, ...) добавляет элемент в самое начало списка.",
+    "Вызови snake.insert(0, (2, 1)), а потом выведи snake."
+  ]
+];
+let day=1,done=[],drafts={},hintLevel=0,pyodide=null,loading=null;
 const $=id=>document.getElementById(id);
-function loadProgress(){try{const s=JSON.parse(localStorage.getItem("zedalit-python-v2")||"{}");done=Array.isArray(s.done)?s.done:[];day=Math.min(30,Math.max(1,s.day||1));}catch{}}
-function save(){localStorage.setItem("zedalit-python-v2",JSON.stringify({done,day}));$("count").textContent=done.length;$("percent").textContent=Math.round(done.length/30*100)+"%";$("bar").style.width=(done.length/30*100)+"%";}
-function render(){const l=lessons[day-1];$("daytag").textContent="ДЕНЬ "+day+" ИЗ 30"+(done.includes(day)?" • ПРОЙДЕН":"");$("heading").textContent=l[0];$("subtitle").textContent="Урок "+day+" • "+l[1];$("theory").textContent=l[1];$("sample").textContent=l[2];$("explain").textContent=l[3];$("task").textContent=l[4]==="print"?"Задание: "+l[5]:"Задание: "+l[5];$("code").value=l[6];$("notice").textContent="";$("notice").className="";$("output").textContent="Нажми RUN, чтобы запустить Python.";$("prev").disabled=day===1;$("next").disabled=day===30;save();renderList();}
+function loadProgress(){try{const s=JSON.parse(localStorage.getItem("zedalit-python-v2")||"{}");done=Array.isArray(s.done)?s.done:[];drafts=s.drafts&&typeof s.drafts==="object"?s.drafts:{};day=Math.min(30,Math.max(1,s.day||1));}catch{}}
+function save(){localStorage.setItem("zedalit-python-v2",JSON.stringify({done,day,drafts}));$("count").textContent=done.length;$("percent").textContent=Math.round(done.length/30*100)+"%";$("bar").style.width=(done.length/30*100)+"%";}
+function render(){const l=lessons[day-1];$("daytag").textContent="ДЕНЬ "+day+" ИЗ 30"+(done.includes(day)?" • ПРОЙДЕН":"");$("heading").textContent=l[0];$("subtitle").textContent="Урок "+day+" • "+l[1];$("theory").textContent=l[1];$("sample").textContent=conceptExamples[day-1];$("explain").textContent=l[3];$("task").textContent="Задание: "+l[5];$("code").value=Object.prototype.hasOwnProperty.call(drafts,day)?drafts[day]:starters[day-1];$("notice").textContent="";$("notice").className="";$("output").textContent="Нажми RUN, чтобы запустить Python.";$("prev").disabled=day===1;$("next").disabled=day===30;resetHints();save();renderList();}
 function renderList(){const list=$("list");list.innerHTML="";lessons.forEach((l,i)=>{const b=document.createElement("button");b.className="lesson"+(day===i+1?" sel":"");b.innerHTML='<span class="num">'+(done.includes(i+1)?"✓":i+1)+'</span><span><b>'+l[0]+'</b><small>'+l[1]+'</small></span>'+(done.includes(i+1)?'<span class="done">ГОТОВО</span>':"");b.onclick=()=>{day=i+1;render();};list.appendChild(b);});}
 function tab(which){$("scriptPane").hidden=which!=="script";$("consolePane").hidden=which!=="console";$("scriptTab").classList.toggle("active",which==="script");$("consoleTab").classList.toggle("active",which==="console");}
 async function getPython(){if(pyodide)return pyodide;if(!loading){loading=(async()=>{if(!window.loadPyodide)throw Error("Не удалось загрузить Python. Проверь интернет и обнови страницу.");pyodide=await loadPyodide();return pyodide;})();}return loading;}
-$("run").onclick=async()=>{tab("console");$("output").textContent="Загружаю Python…";try{const p=await getPython();let out="";p.setStdout({batched:s=>out+=s+"\n"});p.setStderr({batched:s=>out+=s+"\n"});await p.runPythonAsync($("code").value);$("output").textContent=out.trimEnd()||"Код выполнен. (Нет вывода)";}catch(e){$("output").textContent="Ошибка:\n"+String(e);}};
-$("check").onclick=()=>{const l=lessons[day-1],c=$("code").value.trim();let ok=false;switch(day){case 1:ok=/print\s*\(/.test(c)&&/Hello, World!/.test(c);break;case 2:ok=/\bname\s*=/.test(c)&&/print\s*\(\s*name\s*\)/.test(c);break;case 3:ok=/\bage\s*=/.test(c)&&/type\s*\(/.test(c);break;case 4:ok=/7\s*\+\s*5|5\s*\+\s*7/.test(c);break;case 5:ok=/input\s*\(/.test(c);break;case 6:ok=/int\s*\(/.test(c);break;case 7:ok=/if\s+/.test(c)&&/age\s*>=\s*18/.test(c);break;case 8:ok=/10\s*>\s*4/.test(c);break;case 9:ok=/\band\b/.test(c);break;case 10:ok=/\ba\s*=/.test(c)&&/\bb\s*=/.test(c)&&/print\s*\(\s*a\s*\+\s*b/.test(c);break;case 11:ok=/\w+\s*=\s*\[/.test(c);break;case 12:ok=/\w+\s*\[\s*0\s*\]/.test(c);break;case 13:ok=/for\s+\w+\s+in\s+range\s*\(\s*3\s*\)/.test(c);break;case 14:ok=/while\s+/.test(c)&&/n\s*<\s*2/.test(c);break;case 15:ok=/def\s+hello\s*\(/.test(c);break;case 16:ok=/def\s+add\s*\(/.test(c)&&/return/.test(c);break;case 17:ok=/player\s*=\s*\{/.test(c);break;case 18:ok=/\.lower\s*\(/.test(c);break;case 19:ok=/import\s+math/.test(c)&&/math\.sqrt/.test(c);break;case 20:ok=/import\s+random/.test(c)&&/randint/.test(c);break;case 21:ok=/try\s*:/.test(c)&&/except/.test(c);break;case 22:ok=/open\s*\(/.test(c);break;case 23:ok=/\w+\s*=\s*\([^)]*,/.test(c);break;case 24:ok=/set\s*\(|\w+\s*=\s*\{/.test(c);break;case 25:ok=/class\s+Dog\s*[:(]/.test(c);break;case 26:ok=/self\./.test(c)&&/__init__/.test(c);break;case 27:ok=/import\s+json/.test(c);break;case 28:ok=/import\s+turtle/.test(c)&&/Turtle\s*\(/.test(c);break;case 29:ok=/while\s+/.test(c);break;case 30:ok=/snake\s*=\s*\[/.test(c)&&/insert\s*\(/.test(c);break;}const n=$("notice");if(ok){n.textContent="Отлично! Задание выполнено ✅";n.className="notice good";if(!done.includes(day))done.push(day);save();renderList();$("daytag").textContent="ДЕНЬ "+day+" ИЗ 30 • ПРОЙДЕН";}else{n.textContent="Пока не получилось. Сверься с примером и проверь, что нужная команда есть в коде.";n.className="notice bad";}};
-$("scriptTab").onclick=()=>tab("script");$("consoleTab").onclick=()=>tab("console");$("prev").onclick=()=>{if(day>1){day--;render();}};$("next").onclick=()=>{if(day<30){day++;render();}};$("toggle").onclick=()=>{$("list").hidden=!$("list").hidden;$("toggle").textContent=$("list").hidden?"☷ Все 30 уроков　⌄":"☷ Скрыть уроки　⌃";};loadProgress();render();
+$("run").onclick=async()=>{tab("console");$("output").textContent="Загружаю Python…";try{const p=await getPython();let out="";p.setStdout({batched:s=>out+=s+"\\n"});p.setStderr({batched:s=>out+=s+"\\n"});p.setStdin({stdin:()=>{const value=window.prompt("Python input() — введи значение:");return value===null?"":value;}});await p.runPythonAsync($("code").value);$("output").textContent=out.trimEnd()||"Код выполнен. (Нет вывода)";}catch(e){$("output").textContent="Ошибка:\\n"+String(e);}};
+$("check").onclick=()=>{const l=lessons[day-1],c=$("code").value.split("\n").map(line=>line.split("#")[0]).join("\n").trim();let ok=false;switch(day){case 1:ok=/print\s*\(/.test(c)&&/Hello, World!/.test(c);break;case 2:ok=/\bname\s*=/.test(c)&&/print\s*\(\s*name\s*\)/.test(c);break;case 3:ok=/\bage\s*=/.test(c)&&/type\s*\(/.test(c);break;case 4:ok=/7\s*\+\s*5|5\s*\+\s*7/.test(c);break;case 5:ok=/input\s*\(/.test(c);break;case 6:ok=/int\s*\(/.test(c);break;case 7:ok=/if\s+/.test(c)&&/age\s*>=\s*18/.test(c);break;case 8:ok=/10\s*>\s*4/.test(c);break;case 9:ok=/\band\b/.test(c);break;case 10:ok=/\ba\s*=/.test(c)&&/\bb\s*=/.test(c)&&/print\s*\(\s*a\s*\+\s*b/.test(c);break;case 11:ok=/\w+\s*=\s*\[/.test(c);break;case 12:ok=/\w+\s*\[\s*0\s*\]/.test(c);break;case 13:ok=/for\s+\w+\s+in\s+range\s*\(\s*3\s*\)/.test(c);break;case 14:ok=/while\s+/.test(c)&&/n\s*<\s*2/.test(c);break;case 15:ok=/def\s+hello\s*\(/.test(c);break;case 16:ok=/def\s+add\s*\(/.test(c)&&/return/.test(c);break;case 17:ok=/player\s*=\s*\{/.test(c);break;case 18:ok=/\.lower\s*\(/.test(c);break;case 19:ok=/import\s+math/.test(c)&&/math\.sqrt/.test(c);break;case 20:ok=/import\s+random/.test(c)&&/randint/.test(c);break;case 21:ok=/try\s*:/.test(c)&&/except/.test(c);break;case 22:ok=/open\s*\(/.test(c);break;case 23:ok=/\w+\s*=\s*\([^)]*,/.test(c);break;case 24:ok=/set\s*\(|\w+\s*=\s*\{/.test(c);break;case 25:ok=/class\s+Dog\s*[:(]/.test(c);break;case 26:ok=/self\./.test(c)&&/__init__/.test(c);break;case 27:ok=/import\s+json/.test(c);break;case 28:ok=/import\s+turtle/.test(c)&&/Turtle\s*\(/.test(c);break;case 29:ok=/while\s+/.test(c);break;case 30:ok=/snake\s*=\s*\[/.test(c)&&/insert\s*\(/.test(c);break;}const n=$("notice");if(ok){n.textContent="Отлично! Задание выполнено ✅";n.className="notice good";if(!done.includes(day))done.push(day);save();renderList();$("daytag").textContent="ДЕНЬ "+day+" ИЗ 30 • ПРОЙДЕН";}else{n.textContent="Пока не получилось. Проверь код и запуск в CONSOLE. Можешь открыть подсказку 1 — решение я сразу не раскрываю.";n.className="notice bad";}};
+function resetHints(){hintLevel=0;$("hintContent").innerHTML="";$("hintBtn").disabled=false;$("hintBtn").textContent="Показать подсказку 1";$("solutionBtn").disabled=true;$("hintSolution").hidden=true;$("solutionCode").textContent="";}\nfunction showNextHint(){if(hintLevel>=3)return;const p=document.createElement("p");p.className="hintline";p.textContent="Подсказка "+(hintLevel+1)+": "+lessonHints[day-1][hintLevel];$("hintContent").appendChild(p);hintLevel++;if(hintLevel<3){$("hintBtn").textContent="Показать подсказку "+(hintLevel+1);}else{$("hintBtn").textContent="Все подсказки показаны";$("hintBtn").disabled=true;$("solutionBtn").disabled=false;}}\n$("hintBtn").onclick=showNextHint;$("solutionBtn").onclick=()=>{if(hintLevel<3)return;$("solutionCode").textContent=lessons[day-1][6];$("hintSolution").hidden=false;$("solutionBtn").textContent="Решение показано";$("solutionBtn").disabled=true;};\n$("code").addEventListener("input",()=>{drafts[day]=$("code").value;save();});\n$("scriptTab").onclick=()=>tab("script");$("consoleTab").onclick=()=>tab("console");$("prev").onclick=()=>{if(day>1){drafts[day]=$("code").value;day--;render();}};$("next").onclick=()=>{if(day<30){drafts[day]=$("code").value;day++;render();}};$("toggle").onclick=()=>{$("list").hidden=!$("list").hidden;$("toggle").textContent=$("list").hidden?"☷ Все 30 уроков　⌄":"☷ Скрыть уроки　⌃";};loadProgress();render();
 </script></body></html>
