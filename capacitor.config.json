@@ -1,0 +1,9 @@
+{
+  "appId": "com.zedalit.python",
+  "appName": "ZEDALIT PYTHON",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
